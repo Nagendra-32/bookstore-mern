@@ -1,0 +1,124 @@
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.container {
+  max-width: 1320px;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+.navbar {
+  background: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+  box-shadow: 0 8px 30px rgba(0,0,0,.4);
+}
+
+.navbar-brand {
+  font-size: 28px;
+  font-weight: bold;
+  color: #8b5cf6 !important;
+}
+
+.nav-link {
+  color: #fff !important;
+  transition: .3s;
+}
+
+.nav-link:hover {
+  color: #8b5cf6 !important;
+}
+
+
+
+.btn-primary{
+  background:#8b5cf6;
+  border:none;
+}
+
+.btn-primary:hover{
+  background:#7c3aed;
+}
+
+.btn-success{
+  background:#22c55e;
+  border:none;
+}
+
+.btn-danger{
+  border:none;
+}
+
+
+
+.card{
+  background:#1e293b;
+  color:white;
+  border:none;
+  border-radius:18px;
+  overflow:hidden;
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(139,92,246,.35);
+}
+
+.card img{
+  transition:.4s;
+}
+
+.card:hover img{
+  transform:scale(1.05);
+}
+
+
+
+.form-control{
+  background:#1e293b;
+  color:white;
+  border:1px solid #334155;
+}
+
+.form-control:focus{
+  background:#1e293b;
+  color:white;
+  border-color:#8b5cf6;
+  box-shadow:0 0 10px rgba(139,92,246,.4);
+}
+
+
+
+footer{
+  background:#020617;
+  color:#94a3b8;
+  padding:25px;
+  margin-top:80px;
+  border-top:1px solid #334155;
+}
+
+
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#8b5cf6;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+  background:#0f172a;
+}
